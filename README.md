@@ -89,23 +89,14 @@ Smart Code Analyzer is designed to support a wide range of users, from beginners
 | Technical Interviews                | Analyze and discuss code structure with confidence        |
 
 Project Architecture
-Smart Code Analyzer
-│
-├── Frontend Interface
-│   ├── Code Input
-│   ├── Analysis Dashboard
-│   └── Results Viewer
-│
-├── Analysis Engine
-│   ├── Language Detection
-│   ├── Syntax Analyzer
-│   ├── Structure Analyzer
-│   └── Quality Evaluator
-│
-└── Reporting Module
-    ├── Metrics Generator
-    ├── Insight Engine
-    └── Summary Reports
+| Layer                    | Modules                                                                  | Responsibility                                                              |
+| ------------------------ | ------------------------------------------------------------------------ | --------------------------------------------------------------------------- |
+| **Presentation Layer**   | `app/`, `components/`, `styles/`                                         | Handles user interface, code editor, dashboards, and result visualization.  |
+| **Business Logic Layer** | `hooks/`, `lib/`                                                         | Manages code analysis workflow, state handling, and insight generation.     |
+| **Processing Layer**     | `scripts/`                                                               | Performs helper operations, analysis utilities, and automation tasks.       |
+| **Resource Layer**       | `public/`                                                                | Stores static assets, images, and icons used throughout the application.    |
+| **Configuration Layer**  | `package.json`, `tsconfig.json`, `next.config.mjs`, `postcss.config.mjs` | Defines project dependencies, build settings, and framework configurations. |
+
 
 	Why Smart Code Analyzer?
 
